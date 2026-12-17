@@ -1,0 +1,6 @@
+data/
+*.log
+*.rds
+*.Rhistory
+.RData
+__pycache__/
